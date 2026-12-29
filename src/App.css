@@ -1,0 +1,193 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Gowun+Dodum&family=Playfair+Display:wght@400;500;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Gowun Dodum', sans-serif;
+}
+
+.birthday-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+  position: relative;
+  /* overflow: hidden; */
+
+  background: linear-gradient(
+    135deg,
+    #fff8f5,
+    #fce9ed,
+    #f8e5df
+  );
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 580px;
+  padding: 65px 30px;
+  text-align: center;
+
+  background: rgba(255, 255, 255, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 28px;
+
+  box-shadow:
+    0 20px 60px rgba(160, 110, 120, 0.10);
+
+  backdrop-filter: blur(12px);
+  position: relative;
+  z-index: 2;
+}
+
+.eyebrow {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 10px;
+  letter-spacing: 4px;
+  color: #bd8994;
+  margin-bottom: 25px;
+}
+
+.recipient {
+  font-family: 'Playfair Display', serif;
+  color: #98717b;
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.recipient span {
+  color: #bd8290;
+  font-weight: 600;
+}
+
+.envelope {
+  font-size: 75px;
+  margin-bottom: 20px;
+  animation: float 3s ease-in-out infinite;
+}
+
+h1 {
+  font-family: 'Gowun Dodum', sans-serif;
+  font-size: clamp(36px, 7vw, 52px);
+  line-height: 1.45;
+  color: #805661;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 14px;
+  line-height: 2;
+  color: #987d82;
+  margin-bottom: 30px;
+}
+
+.open-button {
+  border: none;
+  border-radius: 40px;
+  padding: 15px 32px;
+
+  background: #bd8290;
+  color: white;
+
+  font-family: 'Gowun Dodum', sans-serif;
+  font-size: 14px;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.open-button:hover {
+  background: #a56d7c;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(165, 109, 124, 0.2);
+}
+
+.welcome-message {
+  margin: 30px auto 0;
+  padding: 20px;
+  max-width: 350px;
+
+  background: #fff4f3;
+  border-radius: 16px;
+
+  color: #916c75;
+  font-size: 14px;
+  line-height: 2;
+  animation: fadeIn 0.7s ease;
+}
+
+.welcome-message p:first-child {
+  color: #b8798a;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.footer-text {
+  margin-top: 40px;
+  font-family: 'Playfair Display', serif;
+  font-size: 12px;
+  color: #c1a1a5;
+  letter-spacing: 1px;
+}
+
+.floating-heart {
+  position: absolute;
+  color: rgba(190, 130, 145, 0.3);
+  z-index: 1;
+}
+
+.heart-one {
+  top: 12%;
+  left: 13%;
+  font-size: 65px;
+}
+
+.heart-two {
+  bottom: 12%;
+  right: 12%;
+  font-size: 80px;
+}
+
+.heart-three {
+  top: 20%;
+  right: 18%;
+  font-size: 35px;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .welcome-card {
+    padding: 50px 20px;
+  }
+
+  .eyebrow {
+    letter-spacing: 2px;
+  }
+}

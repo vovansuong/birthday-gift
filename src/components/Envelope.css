@@ -1,0 +1,164 @@
+
+.envelope-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 400px;
+}
+
+.envelope-wrapper {
+  text-align: center;
+  width: 100%;
+}
+
+.envelope-title {
+  color: #a77a82;
+  font-size: 14px;
+  margin-bottom: 35px;
+}
+
+.envelope-box {
+  width: 240px;
+  height: 160px;
+  position: relative;
+  margin: auto;
+  cursor: pointer;
+  perspective: 800px;
+}
+
+.envelope-back {
+  position: absolute;
+  inset: 0;
+  background: #e9bdc4;
+  border-radius: 5px;
+  z-index: 1;
+}
+
+.letter-preview {
+  position: absolute;
+  width: 210px;
+  height: 140px;
+  left: 15px;
+  bottom: 5px;
+  background: #fffaf4;
+  z-index: 2;
+  padding: 22px 10px;
+  color: #a77a82;
+  font-size: 12px;
+  line-height: 2;
+  transition: transform 0.8s ease;
+}
+
+.envelope-flap {
+  position: absolute;
+  inset: 0;
+  background: #d99eaa;
+  clip-path: polygon(0 0, 100% 0, 50% 65%);
+  transform-origin: top;
+  transition: transform 0.8s ease;
+  z-index: 5;
+}
+
+.envelope-front {
+  position: absolute;
+  inset: 0;
+  background: #f0cbd0;
+  clip-path: polygon(0 0, 50% 55%, 100% 0, 100% 100%, 0 100%);
+  z-index: 4;
+}
+
+.envelope-seal {
+  position: absolute;
+  z-index: 6;
+  top: 60px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #b8798a;
+  color: white;
+  display: grid;
+  place-items: center;
+  font-size: 20px;
+}
+
+.envelope-box:hover .letter-preview {
+  transform: translateY(-8px);
+}
+
+.envelope-hint {
+  margin-top: 30px;
+  color: #b8798a;
+  font-size: 13px;
+}
+
+.letter-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 35px 28px;
+  background: #fffaf4;
+  border: 1px solid #f2e3df;
+  border-radius: 12px;
+  box-shadow: 0 15px 40px rgba(150, 100, 110, 0.10);
+  animation: letterAppear 0.8s ease;
+  color: #87666d;
+}
+
+.letter-to {
+  color: #b8798a;
+  font-family: 'Playfair Display', serif;
+  font-size: 16px;
+  margin-bottom: 25px;
+}
+
+.letter-card h2 {
+  font-size: 23px;
+  color: #9d6977;
+  margin-bottom: 25px;
+}
+
+.letter-content {
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+.letter-content p {
+  margin-bottom: 15px;
+}
+
+.letter-signature {
+  text-align: right;
+  color: #b8798a;
+  font-size: 14px;
+  margin: 30px 0;
+}
+
+.continue-button {
+  display: block;
+  margin: auto;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: #bd8290;
+  color: white;
+  cursor: pointer;
+  font-family: 'Gowun Dodum', sans-serif;
+}
+
+.continue-button:hover {
+  background: #a56d7c;
+}
+
+@keyframes letterAppear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
